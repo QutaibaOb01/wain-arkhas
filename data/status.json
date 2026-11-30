@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:58:07.923Z",
+  "updated": "2026-11-30T13:43:17.882Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -83,8 +83,8 @@
       "ok": true,
       "regions": {
         "US": 53,
-        "TR": 53,
-        "AR": 53,
+        "TR": 52,
+        "AR": 52,
         "BR": 50,
         "IN": 50,
         "PL": 53,
@@ -92,11 +92,11 @@
         "SA": 50,
         "AE": 50,
         "KW": 50,
-        "EG": 53,
-        "JO": 53,
+        "EG": 52,
+        "JO": 52,
         "VN": 43,
-        "PK": 53,
-        "NG": 53,
+        "PK": 52,
+        "NG": 52,
         "ID": 50,
         "KZ": 50,
         "HK": 50,
@@ -121,22 +121,22 @@
         "AE": 133,
         "KW": 131,
         "ID": 132,
-        "HK": 132,
+        "HK": 133,
         "JP": 126,
         "ZA": 139,
         "MX": 150,
         "GB": 139
       },
-      "mismatched": 138,
+      "mismatched": 136,
       "errors": 0,
       "concepts": 150
     },
     "apple": {
       "ok": true,
       "apps": {
-        "pubg-uc": 144,
+        "pubg-uc": 146,
         "roblox-robux": 60,
-        "free-fire": 76,
+        "free-fire": 75,
         "codm-cp": 98,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
@@ -155,13 +155,13 @@
     }
   },
   "summary": {
-    "services": 344,
-    "prices": 8756,
+    "services": 333,
+    "prices": 8499,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 323
+      "game": 312
     }
   }
 }
