@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:28:49.883Z",
+  "updated": "2026-12-09T16:46:41.866Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -69,7 +69,7 @@
         "KW": 52,
         "EG": 55,
         "JO": 55,
-        "VN": 36,
+        "VN": 35,
         "PK": 55,
         "NG": 55,
         "ID": 52,
@@ -85,27 +85,27 @@
     "xbox-games": {
       "ok": true,
       "markets": {
-        "US": 104,
-        "TR": 103,
-        "AR": 103,
-        "BR": 103,
-        "IN": 104,
-        "PL": 104,
-        "UA": 71,
-        "SA": 101,
-        "AE": 104,
-        "KW": 72,
-        "EG": 72,
-        "VN": 72,
-        "NG": 65,
-        "ID": 72,
-        "HK": 101,
-        "JP": 100,
-        "ZA": 104,
-        "MX": 104,
-        "GB": 104
+        "US": 107,
+        "TR": 106,
+        "AR": 106,
+        "BR": 106,
+        "IN": 107,
+        "PL": 107,
+        "UA": 74,
+        "SA": 104,
+        "AE": 107,
+        "KW": 75,
+        "EG": 75,
+        "VN": 75,
+        "NG": 68,
+        "ID": 75,
+        "HK": 103,
+        "JP": 102,
+        "ZA": 107,
+        "MX": 107,
+        "GB": 107
       },
-      "products": 104
+      "products": 107
     },
     "ps-games": {
       "ok": true,
@@ -116,18 +116,18 @@
         "BR": 148,
         "IN": 137,
         "PL": 137,
-        "UA": 133,
-        "SA": 129,
+        "UA": 134,
+        "SA": 128,
         "AE": 133,
         "KW": 130,
-        "ID": 124,
-        "HK": 126,
+        "ID": 123,
+        "HK": 125,
         "JP": 121,
         "ZA": 137,
         "MX": 150,
         "GB": 137
       },
-      "mismatched": 174,
+      "mismatched": 173,
       "errors": 0,
       "concepts": 150
     },
@@ -136,7 +136,7 @@
       "apps": {
         "pubg-uc": 146,
         "roblox-robux": 60,
-        "free-fire": 77,
+        "free-fire": 79,
         "codm-cp": 99,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
@@ -155,13 +155,13 @@
     }
   },
   "summary": {
-    "services": 376,
-    "prices": 9215,
+    "services": 389,
+    "prices": 9391,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 355
+      "game": 368
     }
   }
 }
