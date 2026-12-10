@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:46:41.866Z",
+  "updated": "2026-12-10T18:14:17.138Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -69,7 +69,7 @@
         "KW": 52,
         "EG": 55,
         "JO": 55,
-        "VN": 35,
+        "VN": 36,
         "PK": 55,
         "NG": 55,
         "ID": 52,
@@ -86,21 +86,21 @@
       "ok": true,
       "markets": {
         "US": 107,
-        "TR": 106,
-        "AR": 106,
+        "TR": 107,
+        "AR": 107,
         "BR": 106,
         "IN": 107,
         "PL": 107,
-        "UA": 74,
+        "UA": 75,
         "SA": 104,
         "AE": 107,
-        "KW": 75,
-        "EG": 75,
-        "VN": 75,
+        "KW": 76,
+        "EG": 76,
+        "VN": 76,
         "NG": 68,
-        "ID": 75,
-        "HK": 103,
-        "JP": 102,
+        "ID": 76,
+        "HK": 105,
+        "JP": 103,
         "ZA": 107,
         "MX": 107,
         "GB": 107
@@ -111,23 +111,23 @@
       "ok": true,
       "regions": {
         "US": 150,
-        "TR": 137,
+        "TR": 135,
         "AR": 150,
         "BR": 148,
-        "IN": 137,
-        "PL": 137,
-        "UA": 134,
-        "SA": 128,
-        "AE": 133,
-        "KW": 130,
+        "IN": 135,
+        "PL": 135,
+        "UA": 132,
+        "SA": 126,
+        "AE": 131,
+        "KW": 128,
         "ID": 123,
         "HK": 125,
-        "JP": 121,
-        "ZA": 137,
+        "JP": 120,
+        "ZA": 135,
         "MX": 150,
-        "GB": 137
+        "GB": 135
       },
-      "mismatched": 173,
+      "mismatched": 191,
       "errors": 0,
       "concepts": 150
     },
@@ -136,14 +136,14 @@
       "apps": {
         "pubg-uc": 146,
         "roblox-robux": 60,
-        "free-fire": 79,
+        "free-fire": 78,
         "codm-cp": 99,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
         "clash-of-clans": 106,
-        "brawl-stars": 82,
+        "brawl-stars": 84,
         "tiktok-coins": 159,
-        "snapchat-plus": 35,
+        "snapchat-plus": 33,
         "youtube-premium": 65,
         "netflix": 61,
         "disney-plus": 18,
@@ -155,13 +155,13 @@
     }
   },
   "summary": {
-    "services": 389,
-    "prices": 9391,
+    "services": 399,
+    "prices": 9597,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 368
+      "game": 378
     }
   }
 }
