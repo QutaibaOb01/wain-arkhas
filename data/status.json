@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:36:37.160Z",
+  "updated": "2026-12-12T18:16:10.096Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -85,83 +85,83 @@
     "xbox-games": {
       "ok": true,
       "markets": {
-        "US": 107,
-        "TR": 105,
-        "AR": 105,
-        "BR": 106,
-        "IN": 107,
-        "PL": 107,
-        "UA": 75,
-        "SA": 103,
-        "AE": 106,
-        "KW": 75,
-        "EG": 75,
-        "VN": 75,
-        "NG": 68,
-        "ID": 76,
-        "HK": 104,
-        "JP": 103,
-        "ZA": 107,
-        "MX": 107,
-        "GB": 107
+        "US": 105,
+        "TR": 103,
+        "AR": 103,
+        "BR": 105,
+        "IN": 105,
+        "PL": 105,
+        "UA": 73,
+        "SA": 101,
+        "AE": 104,
+        "KW": 73,
+        "EG": 73,
+        "VN": 73,
+        "NG": 67,
+        "ID": 74,
+        "HK": 102,
+        "JP": 101,
+        "ZA": 105,
+        "MX": 105,
+        "GB": 105
       },
-      "products": 107
+      "products": 105
     },
     "ps-games": {
       "ok": true,
       "regions": {
         "US": 150,
-        "TR": 135,
+        "TR": 134,
         "AR": 150,
         "BR": 148,
-        "IN": 135,
-        "PL": 135,
-        "UA": 133,
-        "SA": 126,
+        "IN": 134,
+        "PL": 134,
+        "UA": 132,
+        "SA": 127,
         "AE": 131,
         "KW": 128,
         "ID": 123,
         "HK": 126,
         "JP": 120,
-        "ZA": 135,
+        "ZA": 134,
         "MX": 150,
-        "GB": 135
+        "GB": 134
       },
-      "mismatched": 191,
+      "mismatched": 203,
       "errors": 0,
       "concepts": 150
     },
     "apple": {
       "ok": true,
       "apps": {
-        "pubg-uc": 146,
+        "pubg-uc": 128,
         "roblox-robux": 60,
-        "free-fire": 78,
-        "codm-cp": 91,
+        "free-fire": 82,
+        "codm-cp": 99,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
-        "clash-of-clans": 108,
+        "clash-of-clans": 107,
         "brawl-stars": 82,
-        "tiktok-coins": 154,
-        "snapchat-plus": 32,
+        "tiktok-coins": 159,
+        "snapchat-plus": 34,
         "youtube-premium": 0,
         "netflix": 61,
         "disney-plus": 18,
-        "discord-nitro": 42,
-        "telegram-premium": 182,
-        "chatgpt": 42
+        "discord-nitro": 41,
+        "telegram-premium": 181,
+        "chatgpt": 40
       },
       "errors": 0
     }
   },
   "summary": {
-    "services": 404,
+    "services": 403,
     "prices": 9634,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 383
+      "game": 382
     }
   }
 }
