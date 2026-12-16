@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:09:05.281Z",
+  "updated": "2026-12-16T14:25:10.743Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -85,83 +85,83 @@
     "xbox-games": {
       "ok": true,
       "markets": {
-        "US": 103,
-        "TR": 101,
-        "AR": 97,
-        "BR": 103,
-        "IN": 103,
-        "PL": 103,
-        "UA": 72,
-        "SA": 101,
-        "AE": 102,
-        "KW": 71,
-        "EG": 71,
-        "VN": 71,
-        "NG": 65,
-        "ID": 72,
-        "HK": 100,
-        "JP": 99,
-        "ZA": 103,
-        "MX": 103,
-        "GB": 103
+        "US": 102,
+        "TR": 99,
+        "AR": 95,
+        "BR": 101,
+        "IN": 100,
+        "PL": 101,
+        "UA": 68,
+        "SA": 98,
+        "AE": 100,
+        "KW": 67,
+        "EG": 67,
+        "VN": 68,
+        "NG": 63,
+        "ID": 69,
+        "HK": 97,
+        "JP": 96,
+        "ZA": 101,
+        "MX": 101,
+        "GB": 102
       },
-      "products": 103
+      "products": 102
     },
     "ps-games": {
       "ok": true,
       "regions": {
         "US": 150,
-        "TR": 133,
+        "TR": 132,
         "AR": 150,
         "BR": 148,
-        "IN": 132,
-        "PL": 133,
-        "UA": 130,
-        "SA": 127,
-        "AE": 130,
-        "KW": 128,
-        "ID": 123,
-        "HK": 125,
-        "JP": 119,
-        "ZA": 132,
+        "IN": 131,
+        "PL": 132,
+        "UA": 129,
+        "SA": 125,
+        "AE": 128,
+        "KW": 126,
+        "ID": 121,
+        "HK": 123,
+        "JP": 117,
+        "ZA": 131,
         "MX": 150,
-        "GB": 133
+        "GB": 132
       },
-      "mismatched": 219,
+      "mismatched": 231,
       "errors": 0,
       "concepts": 150
     },
     "apple": {
       "ok": true,
       "apps": {
-        "pubg-uc": 143,
+        "pubg-uc": 128,
         "roblox-robux": 60,
         "free-fire": 77,
-        "codm-cp": 98,
-        "mlbb-diamonds": 126,
-        "genshin-crystals": 126,
+        "codm-cp": 89,
+        "mlbb-diamonds": 112,
+        "genshin-crystals": 120,
         "clash-of-clans": 107,
-        "brawl-stars": 86,
+        "brawl-stars": 82,
         "tiktok-coins": 159,
-        "snapchat-plus": 35,
+        "snapchat-plus": 36,
         "youtube-premium": 0,
         "netflix": 61,
         "disney-plus": 18,
         "discord-nitro": 42,
-        "telegram-premium": 182,
+        "telegram-premium": 183,
         "chatgpt": 42
       },
       "errors": 0
     }
   },
   "summary": {
-    "services": 391,
-    "prices": 9320,
+    "services": 394,
+    "prices": 9316,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 370
+      "game": 373
     }
   }
 }
