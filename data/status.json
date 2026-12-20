@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:14:54.297Z",
+  "updated": "2026-12-20T09:24:37.499Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -63,14 +63,14 @@
         "BR": 102,
         "IN": 102,
         "PL": 103,
-        "UA": 67,
+        "UA": 66,
         "SA": 101,
         "AE": 103,
-        "KW": 67,
-        "EG": 67,
-        "VN": 68,
+        "KW": 66,
+        "EG": 66,
+        "VN": 67,
         "NG": 59,
-        "ID": 68,
+        "ID": 67,
         "HK": 99,
         "JP": 97,
         "ZA": 103,
@@ -94,7 +94,7 @@
         "KW": 51,
         "EG": 54,
         "JO": 54,
-        "VN": 48,
+        "VN": 47,
         "PK": 54,
         "NG": 54,
         "ID": 51,
@@ -111,23 +111,23 @@
       "ok": true,
       "regions": {
         "US": 150,
-        "TR": 138,
-        "AR": 150,
+        "TR": 136,
+        "AR": 149,
         "BR": 148,
-        "IN": 137,
-        "PL": 138,
-        "UA": 135,
-        "SA": 130,
+        "IN": 136,
+        "PL": 137,
+        "UA": 134,
+        "SA": 129,
         "AE": 133,
-        "KW": 131,
-        "ID": 125,
-        "HK": 127,
-        "JP": 120,
-        "ZA": 137,
+        "KW": 130,
+        "ID": 126,
+        "HK": 128,
+        "JP": 121,
+        "ZA": 136,
         "MX": 150,
-        "GB": 138
+        "GB": 137
       },
-      "mismatched": 165,
+      "mismatched": 174,
       "errors": 0,
       "concepts": 150
     },
@@ -137,31 +137,31 @@
         "pubg-uc": 147,
         "roblox-robux": 60,
         "free-fire": 78,
-        "codm-cp": 100,
+        "codm-cp": 97,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
-        "clash-of-clans": 112,
-        "brawl-stars": 82,
+        "clash-of-clans": 107,
+        "brawl-stars": 84,
         "tiktok-coins": 160,
-        "snapchat-plus": 35,
+        "snapchat-plus": 36,
         "youtube-premium": 0,
         "netflix": 61,
         "disney-plus": 18,
         "discord-nitro": 42,
-        "telegram-premium": 183,
+        "telegram-premium": 175,
         "chatgpt": 42
       },
       "errors": 0
     }
   },
   "summary": {
-    "services": 398,
-    "prices": 9481,
+    "services": 384,
+    "prices": 9218,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 377
+      "game": 363
     }
   }
 }
