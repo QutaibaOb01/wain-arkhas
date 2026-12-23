@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:16:08.657Z",
+  "updated": "2026-12-23T10:02:52.543Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -8,27 +8,6 @@
     "rates": {
       "ok": true,
       "count": 166
-    },
-    "psplus": {
-      "ok": true,
-      "regions": {
-        "US": 9,
-        "TR": 9,
-        "AR": 9,
-        "BR": 9,
-        "IN": 9,
-        "PL": 9,
-        "UA": 9,
-        "SA": 9,
-        "AE": 9,
-        "KW": 9,
-        "ID": 9,
-        "HK": 9,
-        "JP": 9,
-        "ZA": 9,
-        "MX": 9,
-        "GB": 9
-      }
     },
     "xbox-services": {
       "ok": true,
@@ -54,22 +33,68 @@
         "GB": 14
       }
     },
+    "psplus": {
+      "ok": true,
+      "regions": {
+        "US": 9,
+        "TR": 9,
+        "AR": 9,
+        "BR": 9,
+        "IN": 9,
+        "PL": 9,
+        "UA": 9,
+        "SA": 9,
+        "AE": 9,
+        "KW": 9,
+        "ID": 9,
+        "HK": 9,
+        "JP": 9,
+        "ZA": 9,
+        "MX": 9,
+        "GB": 9
+      }
+    },
+    "xbox-games": {
+      "ok": true,
+      "markets": {
+        "US": 100,
+        "TR": 97,
+        "AR": 97,
+        "BR": 98,
+        "IN": 98,
+        "PL": 99,
+        "UA": 61,
+        "SA": 98,
+        "AE": 99,
+        "KW": 61,
+        "EG": 61,
+        "VN": 62,
+        "NG": 53,
+        "ID": 62,
+        "HK": 95,
+        "JP": 93,
+        "ZA": 99,
+        "MX": 99,
+        "GB": 100
+      },
+      "products": 100
+    },
     "steam": {
       "ok": true,
       "regions": {
-        "US": 55,
+        "US": 54,
         "TR": 54,
         "AR": 54,
         "BR": 51,
         "IN": 51,
-        "PL": 55,
+        "PL": 54,
         "UA": 51,
         "SA": 51,
         "AE": 51,
         "KW": 51,
         "EG": 54,
         "JO": 54,
-        "VN": 47,
+        "VN": 48,
         "PK": 54,
         "NG": 54,
         "ID": 51,
@@ -78,34 +103,9 @@
         "JP": 50,
         "ZA": 51,
         "MX": 51,
-        "GB": 55
+        "GB": 54
       },
-      "games": 55
-    },
-    "xbox-games": {
-      "ok": true,
-      "markets": {
-        "US": 104,
-        "TR": 101,
-        "AR": 100,
-        "BR": 102,
-        "IN": 102,
-        "PL": 103,
-        "UA": 66,
-        "SA": 101,
-        "AE": 103,
-        "KW": 66,
-        "EG": 66,
-        "VN": 67,
-        "NG": 58,
-        "ID": 67,
-        "HK": 99,
-        "JP": 97,
-        "ZA": 103,
-        "MX": 103,
-        "GB": 104
-      },
-      "products": 104
+      "games": 54
     },
     "ps-games": {
       "ok": true,
@@ -116,39 +116,39 @@
         "BR": 149,
         "IN": 137,
         "PL": 137,
-        "UA": 134,
+        "UA": 135,
         "SA": 129,
         "AE": 133,
         "KW": 130,
-        "ID": 123,
-        "HK": 125,
+        "ID": 125,
+        "HK": 127,
         "JP": 119,
         "ZA": 136,
         "MX": 150,
         "GB": 137
       },
-      "mismatched": 178,
+      "mismatched": 173,
       "errors": 0,
       "concepts": 150
     },
     "apple": {
       "ok": true,
       "apps": {
-        "pubg-uc": 137,
+        "pubg-uc": 147,
         "roblox-robux": 60,
         "free-fire": 79,
-        "codm-cp": 98,
-        "mlbb-diamonds": 127,
+        "codm-cp": 99,
+        "mlbb-diamonds": 126,
         "genshin-crystals": 126,
-        "clash-of-clans": 110,
-        "brawl-stars": 78,
+        "clash-of-clans": 108,
+        "brawl-stars": 82,
         "tiktok-coins": 160,
-        "snapchat-plus": 32,
-        "youtube-premium": 0,
+        "snapchat-plus": 34,
+        "youtube-premium": 63,
         "netflix": 61,
         "disney-plus": 18,
         "discord-nitro": 42,
-        "telegram-premium": 167,
+        "telegram-premium": 183,
         "chatgpt": 42
       },
       "errors": 0
@@ -156,7 +156,7 @@
   },
   "summary": {
     "services": 367,
-    "prices": 8881,
+    "prices": 8913,
     "byType": {
       "sub": 3,
       "currency": 10,
