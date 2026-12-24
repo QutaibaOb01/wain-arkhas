@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:02:52.543Z",
+  "updated": "2026-12-24T10:25:05.739Z",
   "sources": {
     "icloud": {
       "ok": true,
@@ -58,23 +58,23 @@
       "ok": true,
       "markets": {
         "US": 100,
-        "TR": 97,
-        "AR": 97,
-        "BR": 98,
-        "IN": 98,
-        "PL": 99,
-        "UA": 61,
-        "SA": 98,
-        "AE": 99,
-        "KW": 61,
-        "EG": 61,
+        "TR": 98,
+        "AR": 98,
+        "BR": 99,
+        "IN": 100,
+        "PL": 100,
+        "UA": 62,
+        "SA": 100,
+        "AE": 100,
+        "KW": 62,
+        "EG": 62,
         "VN": 62,
         "NG": 53,
         "ID": 62,
-        "HK": 95,
-        "JP": 93,
-        "ZA": 99,
-        "MX": 99,
+        "HK": 97,
+        "JP": 95,
+        "ZA": 100,
+        "MX": 100,
         "GB": 100
       },
       "products": 100
@@ -111,23 +111,23 @@
       "ok": true,
       "regions": {
         "US": 150,
-        "TR": 136,
+        "TR": 137,
         "AR": 149,
         "BR": 149,
-        "IN": 137,
-        "PL": 137,
-        "UA": 135,
-        "SA": 129,
-        "AE": 133,
-        "KW": 130,
-        "ID": 125,
-        "HK": 127,
-        "JP": 119,
-        "ZA": 136,
+        "IN": 138,
+        "PL": 138,
+        "UA": 137,
+        "SA": 130,
+        "AE": 134,
+        "KW": 131,
+        "ID": 127,
+        "HK": 128,
+        "JP": 120,
+        "ZA": 137,
         "MX": 150,
-        "GB": 137
+        "GB": 138
       },
-      "mismatched": 173,
+      "mismatched": 162,
       "errors": 0,
       "concepts": 150
     },
@@ -137,31 +137,31 @@
         "pubg-uc": 147,
         "roblox-robux": 60,
         "free-fire": 79,
-        "codm-cp": 99,
+        "codm-cp": 100,
         "mlbb-diamonds": 126,
         "genshin-crystals": 126,
         "clash-of-clans": 108,
         "brawl-stars": 82,
         "tiktok-coins": 160,
-        "snapchat-plus": 34,
-        "youtube-premium": 63,
+        "snapchat-plus": 33,
+        "youtube-premium": 65,
         "netflix": 61,
         "disney-plus": 18,
         "discord-nitro": 42,
-        "telegram-premium": 183,
+        "telegram-premium": 182,
         "chatgpt": 42
       },
       "errors": 0
     }
   },
   "summary": {
-    "services": 367,
-    "prices": 8913,
+    "services": 369,
+    "prices": 8950,
     "byType": {
       "sub": 3,
       "currency": 10,
       "app": 8,
-      "game": 346
+      "game": 348
     }
   }
 }
